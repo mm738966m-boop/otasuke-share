@@ -11,6 +11,7 @@ const ROOT = dirname(fileURLToPath(import.meta.url));
 const SITE = 'https://mm738966m-boop.github.io/otasuke-share/';
 const PAGES = [
   { src: 'src/m1104.html', out: 'm1104/index.html', title: '第1回 お金の回し方', ogTitle: 'せどりの会社を、お金で困らずに回していくために', ogDesc: '11/4のご相談でお話ししたことのまとめ（決算月・役員報酬・税金・資金繰り・売上目標）', og: 'og_m1104.png' },
+  { src: 'src/t1216.html', out: 't1216/index.html', title: '第1回 会社とお金の段取り', ogTitle: '南大沢教室を、ご自分の会社で長く続けていくために', ogDesc: '12/16のご相談でお話ししたことのまとめ（会社の形・設立までの日程・最初のお金・役員報酬・税理士さん・契約書）', og: 'og_t1216.png' },
 ];
 
 const b64 = u8 => Buffer.from(u8).toString('base64');
